@@ -1,0 +1,151 @@
+@import "tailwindcss" source("./");
+
+@theme {
+  --font-sans: "DM Sans Variable", Arial, sans-serif;
+}
+
+:root {
+  font-family: "DM Sans Variable", Arial, sans-serif;
+  color: #202225;
+  background: #f7f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+body {
+  margin: 0;
+  min-width: 0;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  color: inherit;
+}
+button:disabled {
+  cursor: default;
+}
+button,
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+button {
+  border: 0;
+  background: none;
+}
+svg {
+  flex-shrink: 0;
+}
+::selection {
+  color: #fff;
+  background: #3154de;
+}
+:focus-visible {
+  outline: 3px solid #4968f2;
+  outline-offset: 5px;
+}
+.portfolio {
+  --bg: #f7f8fa;
+  --ink: #22252b;
+  --muted: #626772;
+  --line: #d9dce2;
+  --accent: #294edb;
+  color: var(--ink);
+  background: var(--bg);
+}
+.page-width {
+  width: min(1280px, calc(100% - 112px));
+  margin-inline: auto;
+}
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 80;
+  padding: 14px;
+  background: var(--accent);
+  color: var(--bg);
+}
+.skip-link:focus {
+  top: 80px;
+}
+
+.site-header {
+  height: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+.wordmark small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  margin-top: 1px;
+}
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 14px;
+}
+.main-nav > a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid transparent;
+}
+.main-nav > a:hover {
+  color: var(--accent);
+}
+.mobile-menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cabecera y pie compartidos. */
+
+.site-footer { display:flex;justify-content:space-between;gap:24px;align-items:center;padding-block:28px;font-size:12px;color:var(--muted); }
+@media(max-width:760px){.site-header{position:relative;}.mobile-menu{display:flex;flex-shrink:0;}.main-nav{display:none;position:absolute;z-index:10;top:100%;left:0;right:0;background:var(--bg);padding:20px;border:1px solid var(--line);}.main-nav.is-open{display:flex;flex-direction:column;align-items:stretch;gap:8px;}.site-footer{flex-wrap:wrap;gap:16px;}.wordmark{font-size:13px;}.wordmark small{font-size:11px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{transition:none!important;animation:none!important;}}

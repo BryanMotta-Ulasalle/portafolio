@@ -1,0 +1,40 @@
+# Dependencias, compilación y cachés
+node_modules/
+/dist/
+.vite/
+/coverage/
+
+# Variables privadas y configuración local
+.env
+.env.*
+!.env.example
+*.local
+.dev.vars
+.dev.vars.*
+.wrangler/
+.npmrc
+
+# Respaldos, prototipos y documentación de revisión local
+/respaldos/
+/auditoria-final/
+/capturas/
+/capturas-finales/
+/contenido-preparado/
+/revision-visual/
+/contenido-preparado.zip
+/revision-visual.zip
+
+# Archivos temporales y registros
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archivos propios del equipo y del editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
