@@ -1,6 +1,6 @@
 # Portafolio de Bryan David Motta Bedregal
 
-Implementación definitiva local basada en Índice 2.0. React, JavaScript/JSX, Vite y Tailwind CSS; iconos de Lucide. Sin nuevas dependencias, backend ni base de datos. No se ha publicado.
+Implementación definitiva local basada en Índice 2.0. React, JavaScript/JSX, Vite y Tailwind CSS; iconos de Lucide. Sin nuevas dependencias, backend ni base de datos. Publicado en https://portafolio-bryanmotta.pages.dev/.
 
 ## Ejecutar
 
@@ -53,14 +53,20 @@ La precarga de la primera portada está en `index.html`; si cambia el primer pro
 - Directorio de salida: `dist`.
 - Publicar exclusivamente esa salida estática, no la raíz del repositorio ni los respaldos.
 - Las fichas utilizan fragmentos del URL y no requieren redirecciones especiales del servidor.
-- No se realizó ningún despliegue. La vista previa local está en http://127.0.0.1:4173/ mientras su proceso permanezca activo.
+- Sitio publicado: https://portafolio-bryanmotta.pages.dev/. La vista previa local puede iniciarse con `npm run preview`.
 
 ## Antes de publicar
 
-Confirmar la autorización de exhibición de marcas y capturas comerciales si aún está pendiente, y dar la instrucción de despliegue con el destino elegido. No se detectaron bloqueos técnicos en el alcance probado.
+El usuario confirmó el permiso de exhibición de marcas y capturas comerciales y proporcionó la dirección publicada. No se detectaron bloqueos técnicos en el alcance probado.
 
-El CV, los enlaces de demos, un dominio propio y la imagen social pueden incorporarse después. Cuando exista una URL estable, completar canonical y Open Graph con direcciones absolutas reales. Las fichas son vistas de una SPA y no tienen HTML o imagen social independientes.
+El CV, los enlaces de demos, un dominio propio y la imagen social pueden incorporarse después. Canonical, og:url y sitemap ya utilizan la URL pública confirmada. Las fichas son vistas de una SPA y no tienen HTML o imagen social independientes.
 
 Las fuentes de las fotografías de los demos están documentadas en sus archivos originales `docs/FOTOGRAFIAS.md`. La revisión no constituye una auditoría legal de todas las fotografías. Las fichas de las florerías conservan la aclaración sobre imágenes referenciales recreadas con IA.
 
 Los cinco proyectos originales se mantuvieron sin modificaciones, commits ni publicaciones. No se añadieron dependencias a la aplicación en la auditoría; se retiró Space Grotesk por no utilizarse.
+
+## Dirección pública confirmada
+
+https://portafolio-bryanmotta.pages.dev/
+
+Se verificaron en navegador la carga de las cinco portadas y la apertura, recarga y cierre de las cinco fichas, sin errores ni advertencias en consola. Se incorporaron localmente canonical, og:url y sitemap.xml con esta dirección. El mapa incluye la portada: las fichas por fragmento no son páginas independientes para indexación. Estos ajustes requieren subir los cambios al repositorio conectado para aparecer en producción.
